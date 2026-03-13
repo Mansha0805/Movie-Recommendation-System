@@ -114,7 +114,7 @@ Movie-Recommendation-System/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/Movie-Recommendation-System.git
+git clone https://github.com/Mansha0805/Movie-Recommendation-System.git
 cd Movie-Recommendation-System
 
 # 2. Create & activate a virtual environment (recommended)
